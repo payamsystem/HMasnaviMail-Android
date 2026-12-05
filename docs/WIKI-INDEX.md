@@ -4,7 +4,7 @@
 - [معرفی و محدودهٔ کلاینت](../README.md)
 - [راهنمای فارسی](../README-fa.md)
 - [نقشهٔ راه](PROJECT-ROADMAP.md)
-- [Issueها](../issues)
+- [Issueها](https://github.com/payamsystem/HMasnaviMail-Android/issues)
 
 ## تست و انتشار
 - ورود و انقضای session را روی دستگاه واقعی آزمایش کنید.
