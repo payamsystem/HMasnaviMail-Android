@@ -1,7 +1,7 @@
 # HMasnaviMail Android — Project Roadmap
 
 ## اولویت ۱ — اعتبارسنجی دستگاه واقعی
-- [ ] پیگیری [Issue #8](../issues/8): تست WebView روی دستگاه واقعی.
+- [ ] پیگیری [Issue #8](https://github.com/payamsystem/HMasnaviMail-Android/issues/8): تست WebView روی دستگاه واقعی.
 - [ ] تست ورود، خروج، session cookie و انقضای نشست.
 - [ ] تست بارگذاری فایل، دکمهٔ Back، لینک خارجی و خطاهای شبکه/TLS.
 - [ ] ثبت نسخه‌های Android و دستگاه‌های آزمایش‌شده.
